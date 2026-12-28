@@ -1,0 +1,4 @@
+segment,activated_cases,avg_tat_hours,sla_72h_pct
+SMB,144,55.0,79.9
+Mid-market,100,55.3,82.0
+Enterprise,28,82.5,42.9

@@ -1,0 +1,7 @@
+exception,cases,pct_of_all_cases,avg_hours_to_resolve
+missing_documents,33,11.0,28.3
+expired_certificate,20,6.7,30.3
+name_mismatch,18,6.0,31.3
+invalid_cnpj,8,2.7,33.2
+condition_not_met,8,2.7,26.3
+signer_not_authorized,7,2.3,24.0
